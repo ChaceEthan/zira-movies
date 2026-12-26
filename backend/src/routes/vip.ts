@@ -54,6 +54,7 @@ router.patch('/config', authenticateUser, requireRole(['ADMIN', 'SUPER_ADMIN']),
       vipEnabled: typeof req.body.vipEnabled === 'boolean' ? req.body.vipEnabled : current.vipEnabled,
       adFreeForVip: typeof req.body.adFreeForVip === 'boolean' ? req.body.adFreeForVip : current.adFreeForVip,
       reducedAdsForVip: typeof req.body.reducedAdsForVip === 'boolean' ? req.body.reducedAdsForVip : current.reducedAdsForVip,
+      freeViewingGuaranteed: typeof req.body.freeViewingGuaranteed === 'boolean' ? req.body.freeViewingGuaranteed : current.freeViewingGuaranteed,
       plans: updatedPlans,
       benefits: updatedBenefits,
     });
